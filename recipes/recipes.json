@@ -1,0 +1,23 @@
+[
+  {
+    "id": "grandmas-pancakes",
+    "title": "Grandma's Pancakes",
+    "servings": 4,
+    "time": "20 min",
+    "tags": ["breakfast", "sweet"],
+    "ingredients": [
+      "2 cups flour",
+      "2 tbsp sugar",
+      "2 eggs",
+      "1 1/2 cups milk",
+      "2 tbsp melted butter"
+    ],
+    "steps": [
+      "Whisk dry ingredients together.",
+      "Beat eggs and milk, then combine with dry ingredients.",
+      "Stir in melted butter. Batter should be slightly lumpy.",
+      "Cook on a greased griddle until bubbles form, then flip."
+    ],
+    "notes": "Grandma always said to let the batter rest 5 minutes."
+  }
+]
