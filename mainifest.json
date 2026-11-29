@@ -1,0 +1,14 @@
+{
+  "name": "Our Family Recipes",
+  "short_name": "Recipes",
+  "description": "A collection of family recipes",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdf8f3",
+  "theme_color": "#b5552b",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
