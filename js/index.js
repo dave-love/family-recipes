@@ -28,11 +28,7 @@ function renderList(items) {
     const title = document.createElement("h2");
     title.textContent = r.title;
 
-    const meta = document.createElement("div");
-    meta.className = "meta";
-    meta.textContent = `${r.time} · serves ${r.servings}`;
-
-    card.append(title, meta);
+    card.append(title);
     listEl.appendChild(card);
   });
 }
