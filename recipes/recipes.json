@@ -1,837 +1,837 @@
 [
   {
-  "id": "lemonade",
-  "title": "Lemonade",
-  "servings": "4",
-  "time": "5 min",
-  "tags": ["drinks"],
-  "ingredients": [
-    "1/4 cup lemon juice (about 3 lemons, Meyer lemons preferred)",
-    "2 1/4 cups dissolved sugar syrup"
-  ],
-  "steps": [
-    "Mix lemon juice and sugar syrup together.",
-    "Scales well: for 4 wine bottles, use about 9 lemons plus 1 cup sugar."
-  ],
-  "notes": "Dave Love"
-},
-{
-  "id": "sun-tea",
-  "title": "Sun Tea",
-  "servings": "4",
-  "time": "3-4 hours",
-  "tags": ["drinks"],
-  "ingredients": [
-    "1 gallon water, in a glass jug",
-    "3 large Lipton tea bags",
-    "12 Celestial Seasonings tea bags",
-    "1/2 lemon, squeezed (no seeds)",
-    "1/2 cup sugar",
-    "Bunch of mint leaves"
-  ],
-  "steps": [
-    "Combine all ingredients in a glass jug.",
-    "Let steep in direct sun for 3-4 hours."
-  ],
-  "notes": " Dave Love"
-},
-{
-  "id": "faux-kombucha",
-  "title": "Faux Kombucha",
-  "servings": "1",
-  "time": "2 min",
-  "tags": ["drinks"],
-  "ingredients": [
-    "1 cup tap water",
-    "1 Tbsp Bragg's apple cider vinegar",
-    "1 tsp agave",
-    "Ice"
-  ],
-  "steps": [
-    "Combine all ingredients and serve over ice."
-  ],
-  "notes": "Dave Love"
-},
+    "id": "lemonade",
+    "title": "Lemonade",
+    "servings": "4",
+    "time": "5 min",
+    "tags": ["drinks"],
+    "ingredients": [
+      "1/4 cup lemon juice (about 3 lemons, Meyer lemons preferred)",
+      "2 1/4 cups dissolved sugar syrup"
+    ],
+    "steps": [
+      "Mix lemon juice and sugar syrup together.",
+      "Scales well: for 4 wine bottles, use about 9 lemons plus 1 cup sugar."
+    ],
+    "author": "Dave Love"
+  },
   {
-  "id": "whole-wheat-pancakes",
-  "title": "Whole Wheat Pancakes",
-  "servings": "4",
-  "time": "20 min",
-  "tags": ["breakfast"],
-  "ingredients": [
-    "1 cup white flour",
-    "1 cup whole wheat flour",
-    "1 1/4 tsp salt",
-    "4 Tbsp sugar",
-    "2 tsp baking powder",
-    "2 eggs",
-    "4 Tbsp butter, melted",
-    "1 tsp vanilla extract",
-    "1 1/4 cups milk"
-  ],
-  "steps": [
-    "Mix all ingredients.",
-    "Let batter sit 10 minutes.",
-    "Cook on a griddle and flip once bubbles form."
-  ],
-  "notes": "- Dave Love. Referenced as 'Joy of Cooking, p. 236' in the original notes."
-},
-{
-  "id": "fluffy-pancakes",
-  "title": "Fluffy Pancakes",
-  "servings": "6 large pancakes",
-  "time": "20 min",
-  "tags": ["breakfast"],
-  "ingredients": [
-    "3/4 cup milk",
-    "2 Tbsp vinegar",
-    "1 cup flour",
-    "2 Tbsp sugar",
-    "1 tsp baking powder",
-    "1/2 tsp baking soda",
-    "1/2 tsp salt",
-    "1 egg",
-    "2 Tbsp butter, melted"
-  ],
-  "steps": [
-    "Combine milk and vinegar; let sour for 5 minutes.",
-    "Combine flour, sugar, baking powder, baking soda, and salt.",
-    "Mix egg and melted butter into the soured milk, then combine with the dry ingredients."
-  ],
-  "notes": "- Dave Love. Makes 6 large flapjacks. For a less stiff batter, an alternate version uses 1 cup milk."
-},
-{
-  "id": "challah-french-toast",
-  "title": "Challah French Toast",
-  "servings": "4",
-  "time": "Not specified",
-  "tags": ["breakfast"],
-  "ingredients": [
-    "3 eggs",
-    "1/4 cup heavy whipping cream",
-    "1/4 cup milk",
-    "2 Tbsp sugar",
-    "1 pinch of salt",
-    "1 pinch cinnamon"
-  ],
-  "steps": [
-    "Cut challah into six 1/2-inch slices.",
-    "Soak briefly in the egg wash.",
-    "Fry on a buttered skillet."
-  ],
-  "notes": "Dave Love"
-},
-{
-  "id": "simple-granola",
-  "title": "Simple Granola",
-  "servings": "8",
-  "time": "35 min bake",
-  "tags": ["breakfast"],
-  "ingredients": [
-    "5 cups rolled oats",
-    "2 Tbsp flaxseed",
-    "1/2 tsp salt",
-    "1/3 cup sugar",
-    "1/3 cup agave or honey",
-    "1/3 cup vegetable oil",
-    "1/3 cup apple juice or water",
-    "1 tsp vanilla extract"
-  ],
-  "steps": [
-    "Mix the agave, oil, apple juice, and vanilla together.",
-    "Combine with the dry ingredients",
-    "Put mixture in 2 lasagna pans.",
-    "Bake at 325°F for 20 minutes, shake/stir, then bake 15 minutes more.",
-    "Cool on the stovetop or in the oven.",
-    "Store in a jar with a lid.",
-    "be careful not to burn the granola."
-  ],
-  "notes": "Dave Love"
-},
-{
-  "id": "dependable-souffle",
-  "title": "Dependable Souffle",
-  "servings": "6",
-  "time": "Overnight rest + 1 hr bake",
-  "tags": ["breakfast"],
-  "ingredients": [
-    "6 slices bread, buttered and crusts removed",
-    "3/4 lb grated Cheddar cheese",
-    "4 eggs, beaten well",
-    "2 cups milk",
-    "1/2 tsp dry mustard",
-    "1/2 tsp salt",
-    "1/2 lb sautéed fresh mushrooms, or 1 can/pieces of ham or chicken"
-  ],
-  "steps": [
-    "Alternate layers of bread, cheese, and mushrooms (or ham/chicken) in a baking dish.",
-    "Add seasonings to the milk and eggs; pour over all the layers.",
-    "Let stand, refrigerated, overnight.",
-    "Bake 1 hour at 350°F."
-  ],
-  "notes": "Katharine Meacham Conover"
-},
+    "id": "sun-tea",
+    "title": "Sun Tea",
+    "servings": "4",
+    "time": "3-4 hours",
+    "tags": ["drinks"],
+    "ingredients": [
+      "1 gallon water, in a glass jug",
+      "3 large Lipton tea bags",
+      "12 Celestial Seasonings tea bags",
+      "1/2 lemon, squeezed (no seeds)",
+      "1/2 cup sugar",
+      "Bunch of mint leaves"
+    ],
+    "steps": [
+      "Combine all ingredients in a glass jug.",
+      "Let steep in direct sun for 3-4 hours."
+    ],
+    "author": "Dave Love"
+  },
   {
-  "id": "lime-bread",
-  "title": "Lime Bread",
-  "servings": "2 loaves",
-  "time": "50-60 min bake",
-  "tags": ["bread"],
-  "ingredients": [
-    "2/3 cup melted oleo (margarine)",
-    "4 eggs",
-    "2 lime rinds, grated",
-    "1 cup milk",
-    "2 cups sugar",
-    "3 cups flour",
-    "2 1/2 tsp baking powder",
-    "1 cup nuts",
-    "1/4 tsp salt",
-    "1/2 tsp vanilla",
-    "Juice of 1 lime"
-  ],
-  "steps": [
-    "Blend oleo with sugar; add eggs and beat well.",
-    "Stir in grated lime rind and vanilla.",
-    "Combine dry ingredients; add alternately with milk.",
-    "Fold in nuts tossed with a little flour.",
-    "Bake 50 to 60 minutes at 350°F in two greased, wax-paper-lined 9x5-inch pans.",
-    "When done, poke tiny holes in the top with a cake tester and pour lime juice over the loaves."
-  ],
-  "notes": "Helen Love"
-},
-{
-  "id": "pumpkin-bread",
-  "title": "Pumpkin Bread",
-  "servings": "2 loaves",
-  "time": "1 hr bake",
-  "tags": ["bread"],
-  "ingredients": [
-    "2/3 cup shortening",
-    "2 2/3 cups sugar",
-    "4 eggs",
-    "1 (1 lb) can pumpkin",
-    "2/3 cup water",
-    "3 1/3 cups flour",
-    "1 1/2 tsp salt",
-    "1/2 tsp baking powder",
-    "2 tsp baking soda",
-    "1 tsp cinnamon",
-    "1 cup raisins",
-    "1 cup chopped nuts"
-  ],
-  "steps": [
-    "Cream sugar and shortening together.",
-    "Add eggs one at a time.",
-    "Add dry ingredients along with the pumpkin and water.",
-    "Toss raisins and nuts with 1/3 cup flour, then fold in.",
-    "Divide between two greased, wax-paper-lined 9x5-inch pans.",
-    "Bake at 350°F for 1 hour."
-  ],
-  "notes": "Sadie Harrell"
-},
-{
-  "id": "biscuits",
-  "title": "Biscuits",
-  "servings": "Not specified",
-  "time": "15 min",
-  "tags": ["bread"],
-  "ingredients": [
-    "2 cups flour",
-    "4 tsp baking powder",
-    "1/4 tsp baking soda",
-    "3/4 tsp salt",
-    "2 Tbsp butter + 2 Tbsp shortening (or 4 Tbsp butter)",
-    "1 cup buttermilk (or 1 cup milk + 1 Tbsp vinegar)"
-  ],
-  "steps": [
-    "Combine dry ingredients.",
-    "Cut in the butter/shortening.",
-    "Stir in the buttermilk.",
-    "Bake at 450°F till done."
-  ],
-  "notes": "Dave Love"
-},
-{
-  "id": "cornbread",
-  "title": "Cornbread",
-  "servings": "Not specified",
-  "time": "~30 min bake",
-  "tags": ["bread"],
-  "ingredients": [
-    "2 cups cornmeal",
-    "2 cups all-purpose flour",
-    "1 cup sugar",
-    "2 Tbsp baking powder",
-    "2 tsp salt",
-    "2 cups buttermilk",
-    "3 eggs",
-    "2/3 cup vegetable oil"
-  ],
-  "steps": [
-    "Combine the liquid ingredients, then combine with the dry ingredients.",
-    "Bake at 400°F for about 30 minutes."
-  ],
-  "notes": "Dave Love"
-},
-{
-  "id": "sourdough-bread",
-  "title": "Sourdough Bread",
-  "servings": "1 loaf (scalable to 10)",
-  "time": "Multi-hour process (see steps)",
-  "tags": ["bread"],
-  "ingredients": [
-    "100g leaven (50% water + a spoon of starter, 25% whole wheat flour, 25% white flour)",
-    "350g water (80°F)",
-    "450g white flour",
-    "50g whole wheat flour",
-    "10g salt",
-    "50g water (for mixing in salt)"
-  ],
-  "steps": [
-    "Mix the water and leaven.",
-    "Add the flour, mix, and rest 30 minutes.",
-    "Add the salt (dissolved in the remaining water), mix, and rest 1 hour.",
-    "Bulk ferment 3-4 hours at 76-82°F, turning the dough every hour with a wet hand.",
-    "Turn dough onto a floured surface, divide into loaf portions, shape, then bench rest 30 minutes.",
-    "Shape the dough and let it do its final rise for 3-4 hours.",
-    "Bake 20 minutes inside a Dutch oven with the lid on, then 20 minutes more with the lid off."
-  ],
-  "notes": " Dave Love (from the Tartine cookbook)"
-},
-{
-  "id": "challah",
-  "title": "Challah",
-  "servings": "1 loaf",
-  "time": "1.5 hr rising",
-  "tags": ["bread"],
-  "ingredients": [
-    "5 lbs + 2 cups bread flour",
-    "4 cups warm water",
-    "6 packages rapid rise yeast",
-    "8 eggs",
-    "2 Tbsp salt",
-    "2 cups sugar",
-    "1 1/2 cups vegetable oil",
-    "2 eggs, beaten (for egg wash)",
-    "Flour for braiding",
-    "Sesame seeds"
-  ],
-  "steps": [
-    "Dissolve yeast and 2 Tbsp sugar in 2 cups warm water for 10 minutes.",
-    "In a large bowl, beat eggs, add remaining sugar, then oil; mix well.",
-    "Stir in the yeast mixture and the remaining 2 cups of warm water.",
-    "In a very large bowl, pour in the flour and make a well. Add salt, then the egg-yeast mixture. Mix by hand, blending as little as possible.",
-    "Shape into a ball and coat with oil. Cover with a warm, damp cloth and let rise 1 hour.",
-    "Punch down, cover again, and let rise 1/2 hour.",
-    "braid and bake."
-  ],
-  "notes": "Cathy Solomons"
-},
-{
-  "id": "pizza-dough",
-  "title": "Pizza Dough",
-  "servings": "1 pizza",
-  "time": "20 min",
-  "tags": ["bread"],
-  "ingredients": [
-    "510g flour",
-    "2 Tbsp coarse semolina",
-    "15g yeast (or 7g dry yeast)",
-    "9g salt",
-    "325g water"
-  ],
-  "steps": [
-    "let rise for 2 hrs",
-    "roll thin and place on floured baking sheet"
-  ],
-  "notes": "Dave Love"
-},
+    "id": "faux-kombucha",
+    "title": "Faux Kombucha",
+    "servings": "1",
+    "time": "2 min",
+    "tags": ["drinks"],
+    "ingredients": [
+      "1 cup tap water",
+      "1 Tbsp Bragg's apple cider vinegar",
+      "1 tsp agave",
+      "Ice"
+    ],
+    "steps": [
+      "Combine all ingredients and serve over ice."
+    ],
+    "author": "Dave Love"
+  },
   {
-  "id": "balsamic-vinaigrette",
-  "title": "Balsamic Vinaigrette",
-  "servings": "Not specified",
-  "time": "Not specified",
-  "tags": ["appetizer"],
-  "ingredients": [
-    "1/4 cup fresh squeezed orange juice (as the acid)",
-    "1/4 cup olive oil",
-    "2 Tbsp balsamic vinegar",
-    "1 or more garlic cloves, minced",
-    "Salt and pepper, to taste"
-  ],
-  "steps": [
-    "Combine ingredients in a jar. A touch of mustard can help form an emulsion.",
-    "Add the oil slowly while mixing.",
-    "Keeps for a week in the jar."
-  ],
-  "notes": "- Laura McCandlish. Pairs well with a spring mix salad with bacon, bok choy, cranberry, and feta (from Monterey Market)."
-},
-{
-  "id": "tomato-aspic",
-  "title": "Tomato Aspic",
-  "servings": "Not specified",
-  "time": "Overnight chill",
-  "tags": ["appetizer"],
-  "ingredients": [
-    "2 cups V-8 juice",
-    "1 package lemon Jell-O",
-    "Green pepper, chopped",
-    "Green onion, chopped",
-    "Celery, chopped well"
-  ],
-  "steps": [
-    "Heat the V-8 juice and dissolve the Jell-O in it.",
-    "Stir in the remaining ingredients.",
-    "Pour into a greased pan. Chill overnight or for several hours.",
-    "Serve on a lettuce leaf with dressing."
-  ],
-  "notes": "- Katharine Meacham Conover"
-},
-{
-  "id": "transparent-pickles",
-  "title": "Transparent Pickles",
-  "servings": "Not specified",
-  "time": "36 hours",
-  "tags": ["appetizer"],
-  "ingredients": [
-    "3/4 Tbsp alum powder (from the drug store)",
-    "1 jar (1 qt 14 oz) kosher or sour pickles",
-    "3 cups sugar",
-    "3/4 box pickling spices",
-    "2 garlic buds (if desired)",
-    "1/2 cup cider vinegar",
-    "1/4 cup tarragon vinegar"
-  ],
-  "steps": [
-    "Slice pickles 1/4 inch thick. Soak in ice water with alum powder for 2 hours, keeping cold with ice. Drain.",
-    "In a non-aluminum container, layer 1 inch of pickles, 1 inch of sugar, and a clove of garlic. Repeat for a second layer.",
-    "Sprinkle pickling spices over both layers. Pour vinegar over both layers.",
-    "Let stand 36 hours, stirring once a day."
-  ],
-  "notes": "- Helen Love"
-},
-{
-  "id": "cinnamon-cucumber-rings",
-  "title": "Cinnamon Cucumber Rings",
-  "servings": "About 5 quarts",
-  "time": "Multi-day process",
-  "tags": ["appetizer"],
-  "ingredients": [
-    "2 gallons large cucumbers, about 15 (older/yellow ones okay)",
-    "2 cups lime",
-    "8 1/2 qt water",
-    "1 cup apple vinegar",
-    "2 Tbsp alum",
-    "2 bottles red food coloring",
-    "Syrup: 6 cups apple vinegar",
-    "Syrup: 6 cups water",
-    "Syrup: 7 1/2 lbs sugar",
-    "Syrup: 15 or more cinnamon sticks, crushed",
-    "Syrup: 1 (8 oz) package red hots"
-  ],
-  "steps": [
-    "Peel cucumbers, cut into 1/2-inch rings, remove seeds with a melon cutter or spoon.",
-    "Soak in lime water overnight. Drain, wash thoroughly in cold water.",
-    "Cover with water, soak 3 hours covered with ice. Drain.",
-    "Add apple vinegar, alum, red food coloring, and water to cover.",
-    "Mix syrup ingredients and bring to a boil; dissolve the cinnamon/red hots.",
-    "Pour syrup over cucumbers; let stand overnight. Drain. Reheat syrup. Pour over rings; let stand 2 nights.",
-    "On the 3rd morning, heat both the rings and syrup together, then pack into jars."
-  ],
-  "notes": "- Meg Richardson. ⚠️ The scanned page cuts off mid-sentence after 'Do not use an aluminum container' — double check the physical book for the final storage instruction."
-},
-{
-  "id": "macaroni-and-cheese",
-  "title": "Macaroni & Cheese",
-  "servings": "Not specified",
-  "time": "Not specified",
-  "tags": ["appetizer", "main course"],
-  "ingredients": [
-    "Any small pasta, cooked and drained",
-    "1 Tbsp butter",
-    "1/4 cup heavy cream",
-    "2 pinches of flour",
-    "Salt, to taste",
-    "1 Tbsp goat cheese"
-  ],
-  "steps": [
-    "In a sauté pan, mix butter and heavy cream.",
-    "Mix in flour and salt.",
-    "Stir in goat cheese and reduce over medium-low heat.",
-    "Blend pasta with the cheese sauce."
-  ],
-  "notes": "- Dave Love. ⚠️ Page appears to cut off right after this — check for any additional topping/baking step in the original."
-},
-{
-  "id": "peach-apricot-nectar-salad",
-  "title": "Peach-Apricot Nectar Salad",
-  "servings": "Not specified",
-  "time": "Not specified (chill time not given)",
-  "tags": ["appetizer"],
-  "ingredients": [
-    "1 (6 oz) package peach Jell-O",
-    "1 can apricot nectar",
-    "1 small can crushed pineapple",
-    "2 cups water"
-  ],
-  "steps": [
-    "Heat 2 cups water to boiling. Dissolve the Jell-O in it.",
-    "Measure the apricot nectar and drained pineapple juice; add enough water to make 2 cups of liquid total.",
-    "Combine with the Jell-O mixture, then add the pineapple."
-  ],
-  "notes": "- Helen Love. ⚠️ Original text ends here — chilling/setting time not specified."
-},
-{
-  "id": "potato-salad",
-  "title": "Potato Salad",
-  "servings": "Not specified",
-  "time": "Not specified",
-  "tags": ["appetizer"],
-  "ingredients": [
-    "2 cups diced, cooked potatoes",
-    "3 Tbsp Wesson oil",
-    "1 Tbsp vinegar",
-    "1 1/2 tsp salt",
-    "1/8 tsp pepper",
-    "1 tsp dry mustard",
-    "1 Tbsp grated onion",
-    "1/2 cup olives",
-    "2 hard-boiled eggs",
-    "1 cup diced celery",
-    "1/4 cup diced pickles",
-    "1 small can pimentos, diced",
-    "1/3 cup mayonnaise"
-  ],
-  "steps": [
-    "Boil potatoes in their jackets. Boil eggs. Dice the potatoes.",
-    "Blend oil, vinegar, salt, pepper, and mustard; pour over potatoes and toss lightly. Cool.",
-    "Combine remaining ingredients, mix lightly, and chill before serving."
-  ],
-  "notes": "- Helen Love"
-},
-{
-  "id": "fondue",
-  "title": "Fondue",
-  "servings": "Not specified",
-  "time": "Not specified",
-  "tags": ["appetizer"],
-  "ingredients": [
-    "1 lb Gruyère cheese",
-    "1 wine glass white wine",
-    "1/2 Tbsp flour",
-    "1/2 Tbsp water",
-    "1 jigger kirsch"
-  ],
-  "steps": [
-    "Grate the cheese and place it in a container over a hot flame.",
-    "Add warmed wine and bring to a slow boil, stirring.",
-    "When bubbling, add the flour mixed with warm water.",
-    "Stir in the warmed kirsch."
-  ],
-  "notes": "- Sue Love. Transcribed from handwritten notes — please double check against the original."
-},
-{
-  "id": "multi-bean-salad",
-  "title": "Multi-Bean Salad",
-  "servings": "Not specified",
-  "time": "Not specified",
-  "tags": ["appetizer"],
-  "ingredients": [
-    "1 can dark red kidney beans",
-    "1 can cut green beans",
-    "1 can yellow/wax beans",
-    "1 can corn",
-    "1 red onion, chopped",
-    "Marinade: 1/2 cup vinegar",
-    "Marinade: 1/3 cup vegetable or olive oil",
-    "Marinade: 1/4 cup sugar",
-    "Marinade: 1 Tbsp oregano",
-    "Marinade: salt and pepper, to taste"
-  ],
-  "steps": [
-    "Combine beans, corn, and onion.",
-    "Whisk together marinade ingredients and pour over the bean mixture.",
-    "Toss and chill before serving."
-  ],
-  "notes": "- Katharine Meacham Conover"
-},
+    "id": "whole-wheat-pancakes",
+    "title": "Whole Wheat Pancakes",
+    "servings": "4",
+    "time": "20 min",
+    "tags": ["breakfast"],
+    "ingredients": [
+      "1 cup white flour",
+      "1 cup whole wheat flour",
+      "1 1/4 tsp salt",
+      "4 Tbsp sugar",
+      "2 tsp baking powder",
+      "2 eggs",
+      "4 Tbsp butter, melted",
+      "1 tsp vanilla extract",
+      "1 1/4 cups milk"
+    ],
+    "steps": [
+      "Mix all ingredients.",
+      "Let batter sit 10 minutes.",
+      "Cook on a griddle and flip once bubbles form."
+    ],
+    "author": "Dave Love"
+  },
   {
-  "id": "oysters-rockefeller",
-  "title": "Oysters Rockefeller",
-  "servings": "24 oysters",
-  "time": "15 min bake + 3-5 min broil",
-  "tags": ["seafood"],
-  "ingredients": [
-    "24 oysters",
-    "10 oz spinach",
-    "1/2 stick butter",
-    "1/4 cup Parmesan cheese",
-    "6 strips bacon, quartered",
-    "1/2 tsp lemon pepper (or pepper + lemon zest)",
-    "1 tsp garlic salt (or 1 clove crushed garlic)",
-    "2 eggs",
-    "1 cup Italian (not French) bread crumbs - very important!"
-  ],
-  "steps": [
-    "Mix cooked spinach, butter, cheese, pepper, garlic, bread crumbs, and eggs.",
-    "Shuck oysters, top each with the mixture, then with 1/4 slice of bacon.",
-    "Bake 15 minutes at 350°F, then broil 3-5 minutes until the bacon is crisp."
-  ],
-  "notes": "- Sue Love. Originally published by a friend in Southern Living (spelled 'Rockafellow' in the handwritten notes)."
-},
-{
-  "id": "crabcakes",
-  "title": "Gill French's Crabcakes",
-  "servings": "Not specified",
-  "time": "~10 min fry",
-  "tags": ["seafood"],
-  "ingredients": [
-    "1 lb crab meat",
-    "2 slices of bread",
-    "Small handful of parsley",
-    "Salt and pepper, to taste",
-    "1 egg",
-    "1 1/2 tsp oyster sauce",
-    "Pinch of Old Bay",
-    "1 tsp mustard",
-    "1 Tbsp mayonnaise"
-  ],
-  "steps": [
-    "Mix crab meat, bread, parsley, salt, and pepper.",
-    "In a separate bowl, mix egg, oyster sauce, Old Bay, mustard, and mayonnaise. Combine with the crab mixture.",
-    "Fry about 10 minutes in 1-2 inches of oil."
-  ],
-  "notes": "- Gill French, Aug 7, 2010. ⚠️ Frying oil temperature is not specified in the scan."
-},
-{
-  "id": "new-england-clam-chowder",
-  "title": "New England Clam Chowder",
-  "servings": "Not specified",
-  "time": "Not specified",
-  "tags": ["seafood"],
-  "ingredients": [
-    "12 medium clams",
-    "5 slices bacon, diced",
-    "1 medium onion, diced",
-    "6 medium potatoes, diced",
-    "1 can tomato soup",
-    "Salt and pepper, to taste",
-    "Tabasco, to taste"
-  ],
-  "steps": [
-    "Steam the clams, reserving the broth.",
-    "Fry the bacon. Add the diced onion and brown.",
-    "Boil the diced potatoes in the reserved clam broth until soft.",
-    "Add the clams, broth, potatoes, onions, and tomato soup. Cook 10 minutes.",
-    "Season with salt, pepper, and Tabasco."
-  ],
-  "notes": "- Sue Love. ⚠️ Handwriting was hard to decipher in several spots — please double-check quantities and steps against the original page."
-},
-{
-  "id": "shrimp-dip",
-  "title": "Shrimp Dip",
-  "servings": "Not specified",
-  "time": "Not specified",
-  "tags": ["seafood"],
-  "ingredients": [
-    "8 oz cream cheese",
-    "1 can cream of shrimp soup",
-    "1 tsp lemon juice",
-    "Garlic salt, to taste"
-  ],
-  "steps": [
-    "Combine all ingredients and mix until smooth."
-  ],
-  "notes": "- Sue Love. Very brief handwritten recipe — no serving instructions given."
-},
-{
-  "id": "oyster-stew",
-  "title": "Oyster Stew",
-  "servings": "Not specified",
-  "time": "Not specified",
-  "tags": ["seafood"],
-  "ingredients": [
-    "1/2 lb bacon",
-    "1 cup onions, minced",
-    "1 cup celery, minced",
-    "2 quarts half-and-half",
-    "1 quart shucked oysters",
-    "3 Tbsp flour",
-    "Salt, pepper, and 1 tsp Old Bay",
-    "1 Tbsp butter"
-  ],
-  "steps": [
-    "Fry the bacon, remove, then fry the onion and celery in the same pan.",
-    "Heat the half-and-half in a saucepan (do not boil).",
-    "Heat the oysters in their own liquor until the edges curl, then pour the liquor into the half-and-half.",
-    "Add the flour to the onion/celery mixture and season.",
-    "Combine the onion/flour mixture with the half-and-half and oysters."
-  ],
-  "notes": "- Sue Love"
-},
+    "id": "fluffy-pancakes",
+    "title": "Fluffy Pancakes",
+    "servings": "6 large pancakes",
+    "time": "20 min",
+    "tags": ["breakfast"],
+    "ingredients": [
+      "3/4 cup milk",
+      "2 Tbsp vinegar",
+      "1 cup flour",
+      "2 Tbsp sugar",
+      "1 tsp baking powder",
+      "1/2 tsp baking soda",
+      "1/2 tsp salt",
+      "1 egg",
+      "2 Tbsp butter, melted"
+    ],
+    "steps": [
+      "Combine milk and vinegar; let sour for 5 minutes.",
+      "Combine flour, sugar, baking powder, baking soda, and salt.",
+      "Mix egg and melted butter into the soured milk, then combine with the dry ingredients."
+    ],
+    "author": "Dave Love"
+  },
   {
-  "id": "chicken-salad-with-wild-rice",
-  "title": "Chicken Salad with Wild Rice",
-  "servings": "Not specified",
-  "time": "Not specified",
-  "tags": ["main course"],
-  "ingredients": [
-    "Dressing: 1/4 cup white wine vinegar",
-    "Dressing: 1/2 cup olive oil",
-    "Dressing: 1 tsp dried tarragon",
-    "Dressing: 1 tsp salt",
-    "Dressing: 1/2 tsp pepper",
-    "Salad: 1 1/2 cups water",
-    "Salad: salt, to taste",
-    "Salad: 1/2 cup wild rice",
-    "Salad: 2 cups chopped, cooked chicken breasts",
-    "Salad: 1 cup watercress",
-    "Salad: 1/2 cup thinly sliced green onions",
-    "Salad: 1/2 cup chopped celery",
-    "Salad: 1/2 cup blanched almonds, toasted"
-  ],
-  "steps": [
-    "For the dressing, whisk the olive oil slowly into the wine vinegar, then stir in tarragon, salt, and pepper.",
-    "For the salad, cook the wild rice in salted water.",
-    "Combine the rice with the remaining salad ingredients and toss with small amounts of dressing until well coated.",
-    "Chill slightly before serving."
-  ],
-  "notes": "-Cathy Solomons"
-},
-{
-  "id": "rice-cakes",
-  "title": "Rice Cakes",
-  "servings": "Not specified",
-  "time": "Not specified",
-  "tags": ["main course"],
-  "ingredients": [
-    "2 cups brown sushi rice",
-    "2 Tbsp rice wine vinegar",
-    "1 Tbsp brown sugar",
-    "1 Tbsp roasted sesame seeds"
-  ],
-  "steps": [
-    "Mix cooled rice with vinegar, brown sugar, and sesame seeds in a wooden bowl.",
-    "Pack into a greased 1-cup measuring cup to shape.",
-    "Serve with steamed vegetables."
-  ],
-  "notes": "-Dave Love"
-},
-{
-  "id": "swiss-cheese-mushroom-quiche",
-  "title": "Swiss Cheese & Mushroom Quiche",
-  "servings": "4-6 (1 10-inch pie)",
-  "time": "About 1.25 hrs",
-  "tags": ["main course"],
-  "ingredients": [
-    "1 10-inch pie crust, pressed into a pie pan or springform tart pan",
-    "1 tsp butter or margarine",
-    "1 1/2 cups chopped onion",
-    "1/4 lb mushrooms, sliced or minced",
-    "1/2 tsp salt",
-    "Black pepper",
-    "Pinch of thyme",
-    "1/2 tsp dry mustard",
-    "4 large eggs (or 2 whole eggs + 2 egg whites)",
-    "1 1/2 cups milk (can be lowfat)",
-    "2 Tbsp flour",
-    "1 1/2 cups (packed) grated Swiss cheese",
-    "Paprika"
-  ],
-  "steps": [
-    "Preheat oven to 375°F.",
-    "Melt butter in a small pan. Add onions and sauté over medium heat a few minutes. When softening, add mushrooms, salt, pepper, thyme, and mustard. Sauté 5 more minutes; remove from heat.",
-    "Combine eggs, milk, and flour in a blender or food processor; beat well.",
-    "Spread grated cheese over the bottom of the unbaked crust, spread the onion-mushroom mixture on top, pour in the custard, and sprinkle with paprika.",
-    "Bake 35 to 45 minutes, or until solid in the center. Serve hot, warm, or at room temperature."
-  ],
-  "notes": "⚠️ No family member attribution on this page — appears to be a clipping from a published cookbook rather than an original family recipe. Flagging for your review in case you'd like to omit it or credit the source."
-},
-{
-  "id": "brined-chicken",
-  "title": "Brined Chicken",
-  "servings": "Not specified",
-  "time": "12-24 hr brine + bake to 160°F internal",
-  "tags": ["main course"],
-  "ingredients": [
-    "Brine: 1 cup kosher salt",
-    "Brine: 1 cup sugar",
-    "Brine: 1 gallon water",
-    "1 whole raw chicken",
-    "Herb garlic butter"
-  ],
-  "steps": [
-    "Brine the whole chicken in the refrigerator or a cooler filled with ice for 12-24 hours.",
-    "Discard the brine, dress the bird, and push herb garlic butter under the skin.",
-    "Bake at 350°F until a meat thermometer reads 160°F.",
-    "Remove from oven and cover with aluminum foil for 15 minutes before serving."
-  ],
-  "notes": "-Dave Love"
-},
-{
-  "id": "chicken-casserole",
-  "title": "Chicken Casserole",
-  "servings": "12",
-  "time": "30-40 min bake",
-  "tags": ["main course"],
-  "ingredients": [
-    "6 cups diced chicken (about 4 to 6 chicken breasts)",
-    "1 cup chopped green peppers",
-    "1 cup chopped onions",
-    "1 cup sliced celery",
-    "2 cups water chestnuts, sliced or chopped",
-    "White sauce: 8 Tbsp flour",
-    "White sauce: 1/2 tsp salt",
-    "White sauce: 4 Tbsp butter",
-    "White sauce: 4 cups milk (or 2 cups half-and-half + 2 cups milk)",
-    "2 eggs, beaten",
-    "2-3 Tbsp sherry",
-    "Salt and pepper, to taste",
-    "Buttered bread crumbs, for topping"
-  ],
-  "steps": [
-    "Cook the chicken, green peppers, onions, and celery together until tender. Add the water chestnuts.",
-    "Make the white sauce: mix the dry ingredients into melted butter, then add milk gradually and cook a few minutes.",
-    "Add the beaten eggs to the white sauce.",
-    "Combine the white sauce with the chicken mixture. When cooled a few minutes, add the sherry, salt, and pepper to taste.",
-    "Pour into a casserole dish, top with buttered bread crumbs, and bake at 325°F for 30-40 minutes."
-  ],
-  "notes": "- Helen Love. Serves 12."
-},
-{
-  "id": "eggplant-casserole",
-  "title": "Eggplant Casserole",
-  "servings": "About 6",
-  "time": "45 min bake",
-  "tags": ["main course"],
-  "ingredients": [
-    "1 medium eggplant",
-    "2 Tbsp butter",
-    "2 Tbsp flour",
-    "1 cup milk",
-    "1 cup grated cheese",
-    "1 Tbsp grated or minced onion",
-    "1 Tbsp catsup",
-    "3/4 cup bread crumbs",
-    "2 eggs",
-    "Buttered bread crumbs, for topping"
-  ],
-  "steps": [
-    "Peel and dice the eggplant; cook in salted water. Drain and mash.",
-    "Make a sauce: melt butter, add flour, and stir until smooth. Add milk gradually and cook a few minutes.",
-    "Add the grated cheese, onion, catsup, and eggs.",
-    "Place all ingredients in a baking dish.",
-    "Bake at 350°F for 45 minutes. Top with buttered bread crumbs and brown."
-  ],
-  "notes": "- Helen Love. Serves about 6."
-},
-  [
+    "id": "challah-french-toast",
+    "title": "Challah French Toast",
+    "servings": "4",
+    "time": "15 min",
+    "tags": ["breakfast"],
+    "ingredients": [
+      "3 eggs",
+      "1/4 cup heavy whipping cream",
+      "1/4 cup milk",
+      "2 Tbsp sugar",
+      "1 pinch of salt",
+      "1 pinch cinnamon"
+    ],
+    "steps": [
+      "Cut challah into six 1/2-inch slices.",
+      "Soak briefly in the egg wash.",
+      "Fry on a buttered skillet."
+    ],
+    "author": "Dave Love"
+  },
+  {
+    "id": "simple-granola",
+    "title": "Simple Granola",
+    "servings": "8",
+    "time": "35 min bake",
+    "tags": ["breakfast"],
+    "ingredients": [
+      "5 cups rolled oats",
+      "2 Tbsp flaxseed",
+      "1/2 tsp salt",
+      "1/3 cup sugar",
+      "1/3 cup agave or honey",
+      "1/3 cup vegetable oil",
+      "1/3 cup apple juice or water",
+      "1 tsp vanilla extract"
+    ],
+    "steps": [
+      "Mix the agave, oil, apple juice, and vanilla together.",
+      "Combine with the dry ingredients.",
+      "Put mixture in 2 lasagna pans.",
+      "Bake at 325°F for 20 minutes, shake/stir, then bake 15 minutes more.",
+      "Cool on the stovetop or in the oven.",
+      "Store in a jar with a lid.",
+      "Be careful not to burn the granola."
+    ],
+    "author": "Dave Love"
+  },
+  {
+    "id": "dependable-souffle",
+    "title": "Dependable Souffle",
+    "servings": "6",
+    "time": "Overnight rest + 1 hr bake",
+    "tags": ["breakfast"],
+    "ingredients": [
+      "6 slices bread, buttered and crusts removed",
+      "3/4 lb grated Cheddar cheese",
+      "4 eggs, beaten well",
+      "2 cups milk",
+      "1/2 tsp dry mustard",
+      "1/2 tsp salt",
+      "1/2 lb sautéed fresh mushrooms, or 1 can/pieces of ham or chicken"
+    ],
+    "steps": [
+      "Alternate layers of bread, cheese, and mushrooms (or ham/chicken) in a baking dish.",
+      "Add seasonings to the milk and eggs; pour over all the layers.",
+      "Let stand, refrigerated, overnight.",
+      "Bake 1 hour at 350°F."
+    ],
+    "author": "Katharine Meacham Conover"
+  },
+  {
+    "id": "lime-bread",
+    "title": "Lime Bread",
+    "servings": "2 loaves",
+    "time": "50-60 min bake",
+    "tags": ["bread"],
+    "ingredients": [
+      "2/3 cup melted oleo (margarine)",
+      "4 eggs",
+      "2 lime rinds, grated",
+      "1 cup milk",
+      "2 cups sugar",
+      "3 cups flour",
+      "2 1/2 tsp baking powder",
+      "1 cup nuts",
+      "1/4 tsp salt",
+      "1/2 tsp vanilla",
+      "Juice of 1 lime"
+    ],
+    "steps": [
+      "Blend oleo with sugar; add eggs and beat well.",
+      "Stir in grated lime rind and vanilla.",
+      "Combine dry ingredients; add alternately with milk.",
+      "Fold in nuts tossed with a little flour.",
+      "Bake 50 to 60 minutes at 350°F in two greased, wax-paper-lined 9x5-inch pans.",
+      "When done, poke tiny holes in the top with a cake tester and pour lime juice over the loaves."
+    ],
+    "author": "Helen Love"
+  },
+  {
+    "id": "pumpkin-bread",
+    "title": "Pumpkin Bread",
+    "servings": "2 loaves",
+    "time": "1 hr bake",
+    "tags": ["bread"],
+    "ingredients": [
+      "2/3 cup shortening",
+      "2 2/3 cups sugar",
+      "4 eggs",
+      "1 (1 lb) can pumpkin",
+      "2/3 cup water",
+      "3 1/3 cups flour",
+      "1 1/2 tsp salt",
+      "1/2 tsp baking powder",
+      "2 tsp baking soda",
+      "1 tsp cinnamon",
+      "1 cup raisins",
+      "1 cup chopped nuts"
+    ],
+    "steps": [
+      "Cream sugar and shortening together.",
+      "Add eggs one at a time.",
+      "Add dry ingredients along with the pumpkin and water.",
+      "Toss raisins and nuts with 1/3 cup flour, then fold in.",
+      "Divide between two greased, wax-paper-lined 9x5-inch pans.",
+      "Bake at 350°F for 1 hour."
+    ],
+    "author": "Sadie Harrell"
+  },
+  {
+    "id": "biscuits",
+    "title": "Biscuits",
+    "servings": "8-10",
+    "time": "15 min",
+    "tags": ["bread"],
+    "ingredients": [
+      "2 cups flour",
+      "4 tsp baking powder",
+      "1/4 tsp baking soda",
+      "3/4 tsp salt",
+      "2 Tbsp butter + 2 Tbsp shortening (or 4 Tbsp butter)",
+      "1 cup buttermilk (or 1 cup milk + 1 Tbsp vinegar)"
+    ],
+    "steps": [
+      "Combine dry ingredients.",
+      "Cut in the butter/shortening.",
+      "Stir in the buttermilk.",
+      "Bake at 450°F till done."
+    ],
+    "author": "Dave Love"
+  },
+  {
+    "id": "cornbread",
+    "title": "Cornbread",
+    "servings": "8-10",
+    "time": "30 min bake",
+    "tags": ["bread"],
+    "ingredients": [
+      "2 cups cornmeal",
+      "2 cups all-purpose flour",
+      "1 cup sugar",
+      "2 Tbsp baking powder",
+      "2 tsp salt",
+      "2 cups buttermilk",
+      "3 eggs",
+      "2/3 cup vegetable oil"
+    ],
+    "steps": [
+      "Combine the liquid ingredients, then combine with the dry ingredients.",
+      "Bake at 400°F for about 30 minutes."
+    ],
+    "author": "Dave Love"
+  },
+  {
+    "id": "sourdough-bread",
+    "title": "Sourdough Bread",
+    "servings": "1 loaf (scalable to 10)",
+    "time": "Multi-hour process",
+    "tags": ["bread"],
+    "ingredients": [
+      "100g leaven (50% water + a spoon of starter, 25% whole wheat flour, 25% white flour)",
+      "350g water (80°F)",
+      "450g white flour",
+      "50g whole wheat flour",
+      "10g salt",
+      "50g water (for mixing in salt)"
+    ],
+    "steps": [
+      "Mix the water and leaven.",
+      "Add the flour, mix, and rest 30 minutes.",
+      "Add the salt (dissolved in the remaining water), mix, and rest 1 hour.",
+      "Bulk ferment 3-4 hours at 76-82°F, turning the dough every hour with a wet hand.",
+      "Turn dough onto a floured surface, divide into loaf portions, shape, then bench rest 30 minutes.",
+      "Shape the dough and let it do its final rise for 3-4 hours.",
+      "Bake 20 minutes inside a Dutch oven with the lid on, then 20 minutes more with the lid off."
+    ],
+    "author": "Dave Love (from the Tartine cookbook)"
+  },
+  {
+    "id": "challah",
+    "title": "Challah",
+    "servings": "1 loaf",
+    "time": "1.5 hr rising + bake",
+    "tags": ["bread"],
+    "ingredients": [
+      "5 lbs + 2 cups bread flour",
+      "4 cups warm water",
+      "6 packages rapid rise yeast",
+      "8 eggs",
+      "2 Tbsp salt",
+      "2 cups sugar",
+      "1 1/2 cups vegetable oil",
+      "2 eggs, beaten (for egg wash)",
+      "Flour for braiding",
+      "Sesame seeds"
+    ],
+    "steps": [
+      "Dissolve yeast and 2 Tbsp sugar in 2 cups warm water for 10 minutes.",
+      "In a large bowl, beat eggs, add remaining sugar, then oil; mix well.",
+      "Stir in the yeast mixture and the remaining 2 cups of warm water.",
+      "In a very large bowl, pour in the flour and make a well. Add salt, then the egg-yeast mixture. Mix by hand, blending as little as possible.",
+      "Shape into a ball and coat with oil. Cover with a warm, damp cloth and let rise 1 hour.",
+      "Punch down, cover again, and let rise 1/2 hour.",
+      "Braid and bake."
+    ],
+    "author": "Cathy Solomons"
+  },
+  {
+    "id": "pizza-dough",
+    "title": "Pizza Dough",
+    "servings": "1 pizza",
+    "time": "2 hr rise + 20 min",
+    "tags": ["bread"],
+    "ingredients": [
+      "510g flour",
+      "2 Tbsp coarse semolina",
+      "15g yeast (or 7g dry yeast)",
+      "9g salt",
+      "325g water"
+    ],
+    "steps": [
+      "Let rise for 2 hours.",
+      "Roll thin and place on floured baking sheet."
+    ],
+    "author": "Dave Love"
+  },
+  {
+    "id": "balsamic-vinaigrette",
+    "title": "Balsamic Vinaigrette",
+    "servings": "About 3/4 cup",
+    "time": "5 min",
+    "tags": ["appetizer"],
+    "ingredients": [
+      "1/4 cup fresh squeezed orange juice (as the acid)",
+      "1/4 cup olive oil",
+      "2 Tbsp balsamic vinegar",
+      "1 or more garlic cloves, minced",
+      "Salt and pepper, to taste"
+    ],
+    "steps": [
+      "Combine ingredients in a jar. A touch of mustard can help form an emulsion.",
+      "Add the oil slowly while mixing.",
+      "Keeps for a week in the jar."
+    ],
+    "author": "Laura McCandlish"
+  },
+  {
+    "id": "tomato-aspic",
+    "title": "Tomato Aspic",
+    "servings": "6-8",
+    "time": "Overnight chill",
+    "tags": ["appetizer"],
+    "ingredients": [
+      "2 cups V-8 juice",
+      "1 package lemon Jell-O",
+      "Green pepper, chopped",
+      "Green onion, chopped",
+      "Celery, chopped well"
+    ],
+    "steps": [
+      "Heat the V-8 juice and dissolve the Jell-O in it.",
+      "Stir in the remaining ingredients.",
+      "Pour into a greased pan. Chill overnight or for several hours.",
+      "Serve on a lettuce leaf with dressing."
+    ],
+    "author": "Katharine Meacham Conover"
+  },
+  {
+    "id": "transparent-pickles",
+    "title": "Transparent Pickles",
+    "servings": "1 quart jar",
+    "time": "36 hours",
+    "tags": ["appetizer"],
+    "ingredients": [
+      "3/4 Tbsp alum powder (from the drug store)",
+      "1 jar (1 qt 14 oz) kosher or sour pickles",
+      "3 cups sugar",
+      "3/4 box pickling spices",
+      "2 garlic buds (if desired)",
+      "1/2 cup cider vinegar",
+      "1/4 cup tarragon vinegar"
+    ],
+    "steps": [
+      "Slice pickles 1/4 inch thick. Soak in ice water with alum powder for 2 hours, keeping cold with ice. Drain.",
+      "In a non-aluminum container, layer 1 inch of pickles, 1 inch of sugar, and a clove of garlic. Repeat for a second layer.",
+      "Sprinkle pickling spices over both layers. Pour vinegar over both layers.",
+      "Let stand 36 hours, stirring once a day."
+    ],
+    "author": "Helen Love"
+  },
+  {
+    "id": "cinnamon-cucumber-rings",
+    "title": "Cinnamon Cucumber Rings",
+    "servings": "About 5 quarts",
+    "time": "Multi-day process",
+    "tags": ["appetizer"],
+    "ingredients": [
+      "2 gallons large cucumbers, about 15 (older/yellow ones okay)",
+      "2 cups lime",
+      "8 1/2 qt water",
+      "1 cup apple vinegar",
+      "2 Tbsp alum",
+      "2 bottles red food coloring",
+      "Syrup: 6 cups apple vinegar",
+      "Syrup: 6 cups water",
+      "Syrup: 7 1/2 lbs sugar",
+      "Syrup: 15 or more cinnamon sticks, crushed",
+      "Syrup: 1 (8 oz) package red hots"
+    ],
+    "steps": [
+      "Peel cucumbers, cut into 1/2-inch rings, remove seeds with a melon cutter or spoon.",
+      "Soak in lime water overnight. Drain, wash thoroughly in cold water.",
+      "Cover with water, soak 3 hours covered with ice. Drain.",
+      "Add apple vinegar, alum, red food coloring, and water to cover.",
+      "Mix syrup ingredients and bring to a boil; dissolve the cinnamon/red hots.",
+      "Pour syrup over cucumbers; let stand overnight. Drain. Reheat syrup. Pour over rings; let stand 2 nights.",
+      "On the 3rd morning, heat both the rings and syrup together, then pack into jars."
+    ],
+    "author": "Meg Richardson"
+  },
+  {
+    "id": "macaroni-and-cheese",
+    "title": "Macaroni & Cheese",
+    "servings": "2",
+    "time": "15 min",
+    "tags": ["appetizer", "main course"],
+    "ingredients": [
+      "Any small pasta, cooked and drained",
+      "1 Tbsp butter",
+      "1/4 cup heavy cream",
+      "2 pinches of flour",
+      "Salt, to taste",
+      "1 Tbsp goat cheese"
+    ],
+    "steps": [
+      "In a sauté pan, mix butter and heavy cream.",
+      "Mix in flour and salt.",
+      "Stir in goat cheese and reduce over medium-low heat.",
+      "Blend pasta with the cheese sauce."
+    ],
+    "author": "Dave Love"
+  },
+  {
+    "id": "peach-apricot-nectar-salad",
+    "title": "Peach-Apricot Nectar Salad",
+    "servings": "6-8",
+    "time": "4+ hr chill",
+    "tags": ["appetizer"],
+    "ingredients": [
+      "1 (6 oz) package peach Jell-O",
+      "1 can apricot nectar",
+      "1 small can crushed pineapple",
+      "2 cups water"
+    ],
+    "steps": [
+      "Heat 2 cups water to boiling. Dissolve the Jell-O in it.",
+      "Measure the apricot nectar and drained pineapple juice; add enough water to make 2 cups of liquid total.",
+      "Combine with the Jell-O mixture, then add the pineapple."
+    ],
+    "author": "Helen Love"
+  },
+  {
+    "id": "potato-salad",
+    "title": "Potato Salad",
+    "servings": "6",
+    "time": "30 min + chill",
+    "tags": ["appetizer"],
+    "ingredients": [
+      "2 cups diced, cooked potatoes",
+      "3 Tbsp Wesson oil",
+      "1 Tbsp vinegar",
+      "1 1/2 tsp salt",
+      "1/8 tsp pepper",
+      "1 tsp dry mustard",
+      "1 Tbsp grated onion",
+      "1/2 cup olives",
+      "2 hard-boiled eggs",
+      "1 cup diced celery",
+      "1/4 cup diced pickles",
+      "1 small can pimentos, diced",
+      "1/3 cup mayonnaise"
+    ],
+    "steps": [
+      "Boil potatoes in their jackets. Boil eggs. Dice the potatoes.",
+      "Blend oil, vinegar, salt, pepper, and mustard; pour over potatoes and toss lightly. Cool.",
+      "Combine remaining ingredients, mix lightly, and chill before serving."
+    ],
+    "author": "Helen Love"
+  },
+  {
+    "id": "fondue",
+    "title": "Fondue",
+    "servings": "4",
+    "time": "15 min",
+    "tags": ["appetizer"],
+    "ingredients": [
+      "1 lb Gruyère cheese",
+      "1 wine glass white wine",
+      "1/2 Tbsp flour",
+      "1/2 Tbsp water",
+      "1 jigger kirsch"
+    ],
+    "steps": [
+      "Grate the cheese and place it in a container over a hot flame.",
+      "Add warmed wine and bring to a slow boil, stirring.",
+      "When bubbling, add the flour mixed with warm water.",
+      "Stir in the warmed kirsch."
+    ],
+    "author": "Sue Love"
+  },
+  {
+    "id": "multi-bean-salad",
+    "title": "Multi-Bean Salad",
+    "servings": "8-10",
+    "time": "15 min + chill",
+    "tags": ["appetizer"],
+    "ingredients": [
+      "1 can dark red kidney beans",
+      "1 can cut green beans",
+      "1 can yellow/wax beans",
+      "1 can corn",
+      "1 red onion, chopped",
+      "Marinade: 1/2 cup vinegar",
+      "Marinade: 1/3 cup vegetable or olive oil",
+      "Marinade: 1/4 cup sugar",
+      "Marinade: 1 Tbsp oregano",
+      "Marinade: salt and pepper, to taste"
+    ],
+    "steps": [
+      "Combine beans, corn, and onion.",
+      "Whisk together marinade ingredients and pour over the bean mixture.",
+      "Toss and chill before serving."
+    ],
+    "author": "Katharine Meacham Conover"
+  },
+  {
+    "id": "oysters-rockefeller",
+    "title": "Oysters Rockefeller",
+    "servings": "24 oysters",
+    "time": "15 min bake + 3-5 min broil",
+    "tags": ["seafood"],
+    "ingredients": [
+      "24 oysters",
+      "10 oz spinach",
+      "1/2 stick butter",
+      "1/4 cup Parmesan cheese",
+      "6 strips bacon, quartered",
+      "1/2 tsp lemon pepper (or pepper + lemon zest)",
+      "1 tsp garlic salt (or 1 clove crushed garlic)",
+      "2 eggs",
+      "1 cup Italian (not French) bread crumbs - very important!"
+    ],
+    "steps": [
+      "Mix cooked spinach, butter, cheese, pepper, garlic, bread crumbs, and eggs.",
+      "Shuck oysters, top each with the mixture, then with 1/4 slice of bacon.",
+      "Bake 15 minutes at 350°F, then broil 3-5 minutes until the bacon is crisp."
+    ],
+    "author": "Sue Love"
+  },
+  {
+    "id": "crabcakes",
+    "title": "Gill French's Crabcakes",
+    "servings": "4-6 cakes",
+    "time": "10 min fry",
+    "tags": ["seafood"],
+    "ingredients": [
+      "1 lb crab meat",
+      "2 slices of bread",
+      "Small handful of parsley",
+      "Salt and pepper, to taste",
+      "1 egg",
+      "1 1/2 tsp oyster sauce",
+      "Pinch of Old Bay",
+      "1 tsp mustard",
+      "1 Tbsp mayonnaise"
+    ],
+    "steps": [
+      "Mix crab meat, bread, parsley, salt, and pepper.",
+      "In a separate bowl, mix egg, oyster sauce, Old Bay, mustard, and mayonnaise. Combine with the crab mixture.",
+      "Fry about 10 minutes in 1-2 inches of oil."
+    ],
+    "author": "Gill French"
+  },
+  {
+    "id": "new-england-clam-chowder",
+    "title": "New England Clam Chowder",
+    "servings": "4-6",
+    "time": "45 min",
+    "tags": ["seafood"],
+    "ingredients": [
+      "12 medium clams",
+      "5 slices bacon, diced",
+      "1 medium onion, diced",
+      "6 medium potatoes, diced",
+      "1 can tomato soup",
+      "Salt and pepper, to taste",
+      "Tabasco, to taste"
+    ],
+    "steps": [
+      "Steam the clams, reserving the broth.",
+      "Fry the bacon. Add the diced onion and brown.",
+      "Boil the diced potatoes in the reserved clam broth until soft.",
+      "Add the clams, broth, potatoes, onions, and tomato soup. Cook 10 minutes.",
+      "Season with salt, pepper, and Tabasco."
+    ],
+    "author": "Sue Love"
+  },
+  {
+    "id": "shrimp-dip",
+    "title": "Shrimp Dip",
+    "servings": "8",
+    "time": "5 min",
+    "tags": ["seafood"],
+    "ingredients": [
+      "8 oz cream cheese",
+      "1 can cream of shrimp soup",
+      "1 tsp lemon juice",
+      "Garlic salt, to taste"
+    ],
+    "steps": [
+      "Combine all ingredients and mix until smooth."
+    ],
+    "author": "Sue Love"
+  },
+  {
+    "id": "oyster-stew",
+    "title": "Oyster Stew",
+    "servings": "6-8",
+    "time": "30 min",
+    "tags": ["seafood"],
+    "ingredients": [
+      "1/2 lb bacon",
+      "1 cup onions, minced",
+      "1 cup celery, minced",
+      "2 quarts half-and-half",
+      "1 quart shucked oysters",
+      "3 Tbsp flour",
+      "Salt, pepper, and 1 tsp Old Bay",
+      "1 Tbsp butter"
+    ],
+    "steps": [
+      "Fry the bacon, remove, then fry the onion and celery in the same pan.",
+      "Heat the half-and-half in a saucepan (do not boil).",
+      "Heat the oysters in their own liquor until the edges curl, then pour the liquor into the half-and-half.",
+      "Add the flour to the onion/celery mixture and season.",
+      "Combine the onion/flour mixture with the half-and-half and oysters."
+    ],
+    "author": "Sue Love"
+  },
+  {
+    "id": "chicken-salad-with-wild-rice",
+    "title": "Chicken Salad with Wild Rice",
+    "servings": "4-6",
+    "time": "45 min + chill",
+    "tags": ["main course"],
+    "ingredients": [
+      "Dressing: 1/4 cup white wine vinegar",
+      "Dressing: 1/2 cup olive oil",
+      "Dressing: 1 tsp dried tarragon",
+      "Dressing: 1 tsp salt",
+      "Dressing: 1/2 tsp pepper",
+      "Salad: 1 1/2 cups water",
+      "Salad: salt, to taste",
+      "Salad: 1/2 cup wild rice",
+      "Salad: 2 cups chopped, cooked chicken breasts",
+      "Salad: 1 cup watercress",
+      "Salad: 1/2 cup thinly sliced green onions",
+      "Salad: 1/2 cup chopped celery",
+      "Salad: 1/2 cup blanched almonds, toasted"
+    ],
+    "steps": [
+      "For the dressing, whisk the olive oil slowly into the wine vinegar, then stir in tarragon, salt, and pepper.",
+      "For the salad, cook the wild rice in salted water.",
+      "Combine the rice with the remaining salad ingredients and toss with small amounts of dressing until well coated.",
+      "Chill slightly before serving."
+    ],
+    "author": "Cathy Solomons"
+  },
+  {
+    "id": "rice-cakes",
+    "title": "Rice Cakes",
+    "servings": "4",
+    "time": "30 min + cooling",
+    "tags": ["main course"],
+    "ingredients": [
+      "2 cups brown sushi rice",
+      "2 Tbsp rice wine vinegar",
+      "1 Tbsp brown sugar",
+      "1 Tbsp roasted sesame seeds"
+    ],
+    "steps": [
+      "Mix cooled rice with vinegar, brown sugar, and sesame seeds in a wooden bowl.",
+      "Pack into a greased 1-cup measuring cup to shape.",
+      "Serve with steamed vegetables."
+    ],
+    "author": "Dave Love"
+  },
+  {
+    "id": "swiss-cheese-mushroom-quiche",
+    "title": "Swiss Cheese & Mushroom Quiche",
+    "servings": "4-6",
+    "time": "1 hr 15 min",
+    "tags": ["main course"],
+    "ingredients": [
+      "1 10-inch pie crust, pressed into a pie pan or springform tart pan",
+      "1 tsp butter or margarine",
+      "1 1/2 cups chopped onion",
+      "1/4 lb mushrooms, sliced or minced",
+      "1/2 tsp salt",
+      "Black pepper",
+      "Pinch of thyme",
+      "1/2 tsp dry mustard",
+      "4 large eggs (or 2 whole eggs + 2 egg whites)",
+      "1 1/2 cups milk (can be lowfat)",
+      "2 Tbsp flour",
+      "1 1/2 cups (packed) grated Swiss cheese",
+      "Paprika"
+    ],
+    "steps": [
+      "Preheat oven to 375°F.",
+      "Melt butter in a small pan. Add onions and sauté over medium heat a few minutes. When softening, add mushrooms, salt, pepper, thyme, and mustard. Sauté 5 more minutes; remove from heat.",
+      "Combine eggs, milk, and flour in a blender or food processor; beat well.",
+      "Spread grated cheese over the bottom of the unbaked crust, spread the onion-mushroom mixture on top, pour in the custard, and sprinkle with paprika.",
+      "Bake 35 to 45 minutes, or until solid in the center. Serve hot, warm, or at room temperature."
+    ],
+    "author": "Unknown (published cookbook clipping)"
+  },
+  {
+    "id": "brined-chicken",
+    "title": "Brined Chicken",
+    "servings": "4-6",
+    "time": "12-24 hr brine + bake",
+    "tags": ["main course"],
+    "ingredients": [
+      "Brine: 1 cup kosher salt",
+      "Brine: 1 cup sugar",
+      "Brine: 1 gallon water",
+      "1 whole raw chicken",
+      "Herb garlic butter"
+    ],
+    "steps": [
+      "Brine the whole chicken in the refrigerator or a cooler filled with ice for 12-24 hours.",
+      "Discard the brine, dress the bird, and push herb garlic butter under the skin.",
+      "Bake at 350°F until a meat thermometer reads 160°F.",
+      "Remove from oven and cover with aluminum foil for 15 minutes before serving."
+    ],
+    "author": "Dave Love"
+  },
+  {
+    "id": "chicken-casserole",
+    "title": "Chicken Casserole",
+    "servings": "12",
+    "time": "30-40 min bake",
+    "tags": ["main course"],
+    "ingredients": [
+      "6 cups diced chicken (about 4 to 6 chicken breasts)",
+      "1 cup chopped green peppers",
+      "1 cup chopped onions",
+      "1 cup sliced celery",
+      "2 cups water chestnuts, sliced or chopped",
+      "White sauce: 8 Tbsp flour",
+      "White sauce: 1/2 tsp salt",
+      "White sauce: 4 Tbsp butter",
+      "White sauce: 4 cups milk (or 2 cups half-and-half + 2 cups milk)",
+      "2 eggs, beaten",
+      "2-3 Tbsp sherry",
+      "Salt and pepper, to taste",
+      "Buttered bread crumbs, for topping"
+    ],
+    "steps": [
+      "Cook the chicken, green peppers, onions, and celery together until tender. Add the water chestnuts.",
+      "Make the white sauce: mix the dry ingredients into melted butter, then add milk gradually and cook a few minutes.",
+      "Add the beaten eggs to the white sauce.",
+      "Combine the white sauce with the chicken mixture. When cooled a few minutes, add the sherry, salt, and pepper to taste.",
+      "Pour into a casserole dish, top with buttered bread crumbs, and bake at 325°F for 30-40 minutes."
+    ],
+    "author": "Helen Love"
+  },
+  {
+    "id": "eggplant-casserole",
+    "title": "Eggplant Casserole",
+    "servings": "6",
+    "time": "45 min bake",
+    "tags": ["main course"],
+    "ingredients": [
+      "1 medium eggplant",
+      "2 Tbsp butter",
+      "2 Tbsp flour",
+      "1 cup milk",
+      "1 cup grated cheese",
+      "1 Tbsp grated or minced onion",
+      "1 Tbsp catsup",
+      "3/4 cup bread crumbs",
+      "2 eggs",
+      "Buttered bread crumbs, for topping"
+    ],
+    "steps": [
+      "Peel and dice the eggplant; cook in salted water. Drain and mash.",
+      "Make a sauce: melt butter, add flour, and stir until smooth. Add milk gradually and cook a few minutes.",
+      "Add the grated cheese, onion, catsup, and eggs.",
+      "Place all ingredients in a baking dish.",
+      "Bake at 350°F for 45 minutes. Top with buttered bread crumbs and brown."
+    ],
+    "author": "Helen Love"
+  },
   {
     "id": "pinto-bean-burgers",
     "title": "Pinto Bean Burgers",
-    "author": "Dave Love",
-    "category": "Mains",
+    "servings": "4 patties",
+    "time": "25 min",
+    "tags": ["main course"],
     "ingredients": [
       "1 small onion, diced",
       "1 pepper, diced",
@@ -850,13 +850,14 @@
       "Pan fry about 7 minutes per side until done.",
       "Goes well with salsa."
     ],
-    "notes": "REVIEW: '1/2 tsp chili' may be chili powder. Dated Tues 9 Sept 2009."
+    "author": "Dave Love"
   },
   {
     "id": "couscous-fennel-pinenuts",
     "title": "Couscous with Fennel and Pine Nuts",
-    "author": "Dave Love",
-    "category": "Sides",
+    "servings": "4",
+    "time": "15 min",
+    "tags": ["side"],
     "ingredients": [
       "1 Tbsp no-salt butter",
       "1 fennel bulb, cut into 1/4 inch cubes",
@@ -873,13 +874,14 @@
       "Add the couscous and remove from heat.",
       "Add the pine nuts and chives, fluff with a fork, and season with salt and pepper."
     ],
-    "notes": "REVIEW: The '3 Tbsp' may apply to the pine nuts or the chives."
+    "author": "Dave Love"
   },
   {
     "id": "vegan-chocolate-stout-chili",
     "title": "Chocolate Stout (Vegan) Chili",
-    "author": "Wendy Legerton",
-    "category": "Soups & Stews",
+    "servings": "6-8",
+    "time": "1 hr 30 min",
+    "tags": ["soup"],
     "ingredients": [
       "2 cups dried pinto beans, soaked 24 hours",
       "32 oz vegetable stock",
@@ -904,13 +906,14 @@
       "Add the spices.",
       "Fold in the beans."
     ],
-    "notes": "REVIEW: The coffee line has a strikethrough on the original. Wendy's notes say to skip coffee next time."
+    "author": "Wendy Legerton"
   },
   {
     "id": "dongpo-pork-winter-melon",
     "title": "Dongpo 'Pork' (Braised Winter Melon)",
-    "author": "Laura McCandlish",
-    "category": "Mains",
+    "servings": "4",
+    "time": "30 min",
+    "tags": ["main course"],
     "ingredients": [
       "1 lb winter melon",
       "2 Tbsp canola oil",
@@ -930,13 +933,14 @@
       "Simmer for 15 minutes.",
       "Add the cornstarch slurry and finish as a sauce."
     ],
-    "notes": ""
+    "author": "Laura McCandlish"
   },
   {
     "id": "brunswick-stew",
     "title": "Brunswick Stew",
-    "author": "Cliff Love",
-    "category": "Soups & Stews",
+    "servings": "10-12",
+    "time": "4-5 hours",
+    "tags": ["soup"],
     "ingredients": [
       "3 lbs chicken parts",
       "1 lb lean beef",
@@ -964,13 +968,14 @@
       "Add the beans, corn, peas, and potatoes. Cook slowly until thick and the potatoes are done.",
       "Remove the bay leaves before serving."
     ],
-    "notes": "REVIEW: Several canned-item lines are hard to read, including the beans, corn, peas, and catsup sizes. Cook times are estimated from the handwriting."
+    "author": "Cliff Love"
   },
   {
     "id": "dal-curry",
     "title": "Dal Curry",
-    "author": "Dave Love",
-    "category": "Mains",
+    "servings": "4",
+    "time": "35 min",
+    "tags": ["main course"],
     "ingredients": [
       "1 cup lentils (brown for firm, red for mushy)",
       "2 cups vegetable stock",
@@ -991,13 +996,14 @@
       "Add the lentils and cook until done.",
       "Top with cilantro. Serve on rice with a side of plain yogurt."
     ],
-    "notes": ""
+    "author": "Dave Love"
   },
   {
     "id": "hot-chicken-salad",
     "title": "Hot Chicken Salad",
-    "author": "Katharine Meacham Conover",
-    "category": "Mains",
+    "servings": "6-8",
+    "time": "15 min bake",
+    "tags": ["main course"],
     "ingredients": [
       "3 cups diced chicken",
       "1/2 cup chicken broth",
@@ -1019,13 +1025,14 @@
       "Top with the crushed chips.",
       "Bake at 450°F for 15 minutes or until brown."
     ],
-    "notes": ""
+    "author": "Katharine Meacham Conover"
   },
   {
     "id": "oatmeal-cookies",
     "title": "Oatmeal Cookies",
-    "author": "Wendy Legerton",
-    "category": "Desserts",
+    "servings": "2 dozen",
+    "time": "12 min bake",
+    "tags": ["dessert"],
     "ingredients": [
       "1/2 cup butter",
       "3/4 cup sugar",
@@ -1045,13 +1052,14 @@
       "Stir in the oats and chopped figs.",
       "Bake at 350°F for 10 to 12 minutes."
     ],
-    "notes": "The mixing steps are not written in the original. The steps above are assumed from the standard method."
+    "author": "Wendy Legerton"
   },
   {
     "id": "brownies",
     "title": "Brownies",
-    "author": "Dave Love",
-    "category": "Desserts",
+    "servings": "12-16",
+    "time": "30 min bake",
+    "tags": ["dessert"],
     "ingredients": [
       "1/2 cup butter",
       "3 oz baking chocolate",
@@ -1067,13 +1075,14 @@
       "Pour into a 10 x 10 inch pan.",
       "Bake at 375°F for 30 minutes."
     ],
-    "notes": "Dave's note: less sweet and denser than Joy of Cooking. Nice texture, not too sweet or bitter. Chocolate chips could be a good addition. Dated Sat 28 Feb 2009."
+    "author": "Dave Love"
   },
   {
     "id": "fruit-cobbler",
     "title": "Fruit Cobbler",
-    "author": "Mark Bittman",
-    "category": "Desserts",
+    "servings": "6-8",
+    "time": "45 min bake",
+    "tags": ["dessert"],
     "ingredients": [
       "4 to 6 cups fruit",
       "1/2 to 3/4 cup sugar (split between fruit and batter)",
@@ -1090,13 +1099,14 @@
       "Drop the batter over the fruit.",
       "Bake at 375°F until golden yellow, 35 to 45 minutes."
     ],
-    "notes": "REVIEW: The sugar bracket on the original is ambiguous about how much goes into the batter versus the fruit."
+    "author": "Mark Bittman"
   },
   {
     "id": "yellow-cake-chocolate-icing",
     "title": "Yellow Cake with Chocolate Icing",
-    "author": "Dave Love",
-    "category": "Desserts",
+    "servings": "8-10",
+    "time": "35 min bake",
+    "tags": ["dessert"],
     "ingredients": [
       "2 1/4 cups flour",
       "1 1/2 cups sugar",
@@ -1121,13 +1131,14 @@
       "For the icing: boil the sugar, cornstarch, cocoa, butter, salt, and water.",
       "Add 6 Tbsp butter and 1 Tbsp vanilla off heat."
     ],
-    "notes": "REVIEW: Cake mixing order is not written. The icing 'add' step may be off heat."
+    "author": "Dave Love"
   },
   {
     "id": "sour-cream-coffee-cake",
     "title": "Sour Cream Coffee Cake",
-    "author": "Helen Love",
-    "category": "Desserts",
+    "servings": "10-12",
+    "time": "1 hr bake",
+    "tags": ["dessert"],
     "ingredients": [
       "1 cup oleo",
       "2 cups sugar",
@@ -1151,13 +1162,14 @@
       "Cool 10 minutes, then remove from pan.",
       "When cold, sprinkle with powdered sugar."
     ],
-    "notes": ""
+    "author": "Helen Love"
   },
   {
     "id": "balsamic-strawberries",
     "title": "Balsamic Strawberries",
-    "author": "Laura Meacham Keane",
-    "category": "Desserts",
+    "servings": "4",
+    "time": "1 hr chill",
+    "tags": ["dessert"],
     "ingredients": [
       "4 cups strawberries, halved or quartered",
       "2 Tbsp unpacked brown sugar",
@@ -1170,13 +1182,14 @@
       "Combine the strawberries, sugar, vinegar, and pepper in a bowl. Refrigerate at least 1 hour, stirring at least once.",
       "Serve in small glasses or bowls. Top with 2 Tbsp yogurt and mint."
     ],
-    "notes": ""
+    "author": "Laura Meacham Keane"
   },
   {
     "id": "buttermilk-ice-cream",
     "title": "Buttermilk Ice Cream",
-    "author": "the Legerton Family",
-    "category": "Desserts",
+    "servings": "1 gallon",
+    "time": "Churn time varies",
+    "tags": ["dessert"],
     "ingredients": [
       "2 quarts buttermilk",
       "1 pint whipping cream",
@@ -1189,13 +1202,14 @@
       "Churn in an ice cream maker.",
       "Makes about 1 gallon. Excellent with fresh blueberries or balsamic strawberries on top."
     ],
-    "notes": ""
+    "author": "the Legerton Family"
   },
   {
     "id": "grans-chocolate-chip-cookies",
     "title": "Gran's Chocolate Chip Cookies (Toll House)",
-    "author": "Helen Love (Gran)",
-    "category": "Desserts",
+    "servings": "5 dozen",
+    "time": "11 min bake",
+    "tags": ["dessert"],
     "ingredients": [
       "2 1/4 cups all-purpose flour",
       "1 tsp baking soda",
@@ -1219,13 +1233,14 @@
       "Bake 9 to 11 minutes until golden brown.",
       "Cool on baking sheets for 2 minutes, then move to wire racks to cool completely."
     ],
-    "notes": "Makes about 60 cookies. Originally from the Nestle website."
+    "author": "Helen Love (Gran)"
   },
   {
     "id": "apple-pie",
     "title": "Apple Pie",
-    "author": "Helen Love",
-    "category": "Desserts",
+    "servings": "6-8",
+    "time": "45 min bake",
+    "tags": ["dessert"],
     "ingredients": [
       "5 or 6 medium apples, sliced thin",
       "1/2 cup orange juice",
@@ -1244,13 +1259,14 @@
       "Cover with pastry strips.",
       "Bake at 400°F for 30 to 45 minutes."
     ],
-    "notes": "See also the printed clipping version."
+    "author": "Helen Love"
   },
   {
     "id": "apple-pie-clipping",
     "title": "Apple Pie (Printed Clipping Version)",
-    "author": "Helen Love",
-    "category": "Desserts",
+    "servings": "6-8",
+    "time": "45 min bake",
+    "tags": ["dessert"],
     "ingredients": [
       "5 medium-sized tart apples, sliced",
       "1/2 cup orange juice",
@@ -1267,13 +1283,14 @@
       "Place apple slices in the unbaked pie crust. Cover with pastry strips.",
       "Bake at 400°F for 30 to 45 minutes. If the crust gets too brown, cover with foil."
     ],
-    "notes": "Clipping from a cookbook, annotated 'Helen Love'. Variant of the handwritten apple pie."
+    "author": "Helen Love"
   },
   {
     "id": "strawberry-pie",
     "title": "Strawberry Pie",
-    "author": "Sue Love",
-    "category": "Desserts",
+    "servings": "6-8",
+    "time": "20 min + chill",
+    "tags": ["dessert"],
     "ingredients": [
       "1 cup sugar",
       "1 cup boiling water",
@@ -1293,13 +1310,14 @@
       "Pour into the baked pie shell.",
       "Serve with whipped cream or ice cream."
     ],
-    "notes": ""
+    "author": "Sue Love"
   },
   {
     "id": "strawberry-cake",
     "title": "Strawberry Cake",
-    "author": "Sue Love",
-    "category": "Desserts",
+    "servings": "10-12",
+    "time": "45 min bake",
+    "tags": ["dessert"],
     "ingredients": [
       "1 box yellow cake mix",
       "2 Tbsp flour",
@@ -1312,13 +1330,14 @@
       "Combine all ingredients and mix.",
       "Bake at 350°F for about 45 minutes in a tube pan."
     ],
-    "notes": "REVIEW: Oven time and pan type are hard to read. Original may say 'Bake 350 tube pan 45'."
+    "author": "Sue Love"
   },
   {
     "id": "blueberry-pie",
     "title": "Blueberry Pie",
-    "author": "Sue Love",
-    "category": "Desserts",
+    "servings": "6-8",
+    "time": "40 min bake",
+    "tags": ["dessert"],
     "ingredients": [
       "4 cups blueberries",
       "3/4 to 1 cup sugar",
@@ -1335,13 +1354,14 @@
       "Dot with butter and cut slits in the top crust.",
       "Bake at 400°F for 35 to 40 minutes."
     ],
-    "notes": "REVIEW: Crust type and exact baking steps are not written."
+    "author": "Sue Love"
   },
   {
     "id": "easy-pecan-pie",
     "title": "Easy Pecan Pie",
-    "author": "Marie Solomons",
-    "category": "Desserts",
+    "servings": "6-8",
+    "time": "50 min bake",
+    "tags": ["dessert"],
     "ingredients": [
       "1 9 inch unbaked pie shell (ready-made)",
       "3 eggs",
@@ -1358,13 +1378,14 @@
       "Pour into the unbaked pie shell.",
       "Bake 40 to 50 minutes until a knife inserted comes out clean."
     ],
-    "notes": ""
+    "author": "Marie Solomons"
   },
   {
     "id": "chess-pie",
     "title": "Chess Pie",
-    "author": "Helen Love",
-    "category": "Desserts",
+    "servings": "6-8",
+    "time": "40 min bake",
+    "tags": ["dessert"],
     "ingredients": [
       "1 1/2 cups sugar",
       "3 eggs",
@@ -1383,13 +1404,14 @@
       "Pour into the unbaked shell.",
       "Bake at 350°F for 30 to 40 minutes."
     ],
-    "notes": ""
+    "author": "Helen Love"
   },
   {
     "id": "deep-dish-pie",
     "title": "Deep Dish Pie",
-    "author": "Helen Love",
-    "category": "Desserts",
+    "servings": "6",
+    "time": "45 min bake",
+    "tags": ["dessert"],
     "ingredients": [
       "1 lb 2 1/2 oz can of berries, peaches, etc.",
       "1 cup flour",
@@ -1406,13 +1428,14 @@
       "Pour the can of fruit over the batter.",
       "Bake at 350°F for 30 to 45 minutes."
     ],
-    "notes": "Serves 6."
+    "author": "Helen Love"
   },
   {
     "id": "frozen-lemon-pie",
     "title": "Frozen Lemon Pie",
-    "author": "Helen Love",
-    "category": "Desserts",
+    "servings": "6-8",
+    "time": "30 min + freeze",
+    "tags": ["dessert"],
     "ingredients": [
       "3 egg yolks",
       "1/4 tsp salt",
@@ -1433,13 +1456,14 @@
       "Sprinkle half the crumbs in a freezing tray. Add the lemon mixture, then top with the remaining crumbs.",
       "Freeze until firm."
     ],
-    "notes": "Serves 6 to 8."
+    "author": "Helen Love"
   },
   {
     "id": "banana-pudding",
     "title": "Banana Pudding",
-    "author": "Helen Love",
-    "category": "Desserts",
+    "servings": "6",
+    "time": "30 min + chill",
+    "tags": ["dessert"],
     "ingredients": [
       "Vanilla wafers",
       "Sliced bananas",
@@ -1459,13 +1483,14 @@
       "Beat the egg whites until stiff, adding sugar. Spread on top.",
       "Brown in the oven."
     ],
-    "notes": "Serves 6 to 8."
+    "author": "Helen Love"
   },
   {
     "id": "peach-pie",
     "title": "Peach Pie",
-    "author": "Dave Love",
-    "category": "Desserts",
+    "servings": "6-8",
+    "time": "45 min bake",
+    "tags": ["dessert"],
     "ingredients": [
       "5 cups sliced, peeled peaches",
       "1 Tbsp lemon juice",
@@ -1479,13 +1504,14 @@
       "Combine the peaches, lemon juice, almond extract, sugar, tapioca, and salt.",
       "Dot with butter and bake at 425°F for 45 minutes."
     ],
-    "notes": "Dated Aug 7, 2010."
+    "author": "Dave Love"
   },
   {
     "id": "galette-dough",
     "title": "Galette Dough",
-    "author": "Alice Waters",
-    "category": "Desserts",
+    "servings": "1 galette",
+    "time": "10 min + 45 min chill",
+    "tags": ["dessert"],
     "ingredients": [
       "2 cups flour",
       "1 tsp sugar",
@@ -1496,13 +1522,14 @@
       "Crumble the butter into the dry ingredients.",
       "Chill for at least 45 minutes."
     ],
-    "notes": "From Alice Waters, Chez Panisse Cafe Cookbook, p. 227. REVIEW: No water or binder is listed, so check the cookbook."
+    "author": "Alice Waters"
   },
   {
     "id": "creme-fraiche",
     "title": "Crème Fraîche",
-    "author": "Traditional",
-    "category": "Sides",
+    "servings": "1 pint",
+    "time": "24-48 hr counter rest",
+    "tags": ["side"],
     "ingredients": [
       "1 pint heavy whipping cream",
       "1 Tbsp buttermilk"
@@ -1512,13 +1539,14 @@
       "Leave on the counter until a skin forms and the liquid turns solid.",
       "Store refrigerated for up to 2 weeks."
     ],
-    "notes": ""
+    "author": "Traditional"
   },
   {
     "id": "pan-fried-figs",
     "title": "Pan Fried Figs",
-    "author": "Dave Love",
-    "category": "Desserts",
+    "servings": "2",
+    "time": "10 min",
+    "tags": ["dessert"],
     "ingredients": [
       "4 halved figs",
       "2 Tbsp sugar",
@@ -1530,13 +1558,14 @@
       "Add the figs and let them brown before flipping.",
       "Serve with whipped cream or crème fraîche."
     ],
-    "notes": ""
+    "author": "Dave Love"
   },
   {
     "id": "chocolate-mousse",
     "title": "Chocolate Mousse",
-    "author": "Bridgette Fischer",
-    "category": "Desserts",
+    "servings": "1 (scale up as needed)",
+    "time": "15 min + chill",
+    "tags": ["dessert"],
     "ingredients": [
       "1 egg, separated (per serving)",
       "1 oz bittersweet chocolate (REVIEW: could read '10z')",
@@ -1549,13 +1578,14 @@
       "Pour into individual serving bowls and chill until firm.",
       "Increase the recipe to serve as many as needed."
     ],
-    "notes": ""
+    "author": "Bridgette Fischer"
   },
   {
     "id": "green-tea-ice-cream",
     "title": "Green Tea Ice Cream",
-    "author": "Dave Love",
-    "category": "Desserts",
+    "servings": "1 quart",
+    "time": "15 min cook + 1 hr chill + churn",
+    "tags": ["dessert"],
     "ingredients": [
       "1 Tbsp green tea",
       "3 egg yolks",
@@ -1572,6 +1602,6 @@
       "Pour through a sieve and chill for 1 hour.",
       "Add to the ice cream maker and churn."
     ],
-    "notes": ""
-  }  
+    "author": "Dave Love"
+  }
 ]
