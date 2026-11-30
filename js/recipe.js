@@ -1,6 +1,5 @@
 const statusEl = document.getElementById("status");
 const articleEl = document.getElementById("recipe");
-const notesEl = document.getElementById("notes");
 const wakeBtn = document.getElementById("wake-toggle");
 const id = new URLSearchParams(location.search).get("id");
 
@@ -37,8 +36,14 @@ function show(r) {
   document.getElementById("title").textContent = r.title;
   document.getElementById("meta").textContent = `${r.time} · serves ${r.servings}`;
 
-  notesEl.textContent = r.notes || "";
-  notesEl.classList.toggle("hidden", !r.notes);
+  // ---- Author byline ----
+  const authorEl = document.getElementById("author");
+  if (authorEl && r.author) {
+    authorEl.textContent = `Recipe by ${r.author}`;
+    authorEl.classList.remove("hidden");
+  } else if (authorEl) {
+    authorEl.classList.add("hidden");
+  }
 
   fillList("ingredients", r.ingredients);
   fillList("steps", r.steps);
@@ -70,7 +75,7 @@ async function requestWakeLock() {
   try {
     wakeLock = await navigator.wakeLock.request("screen");
     wakeLock.addEventListener("release", () => {
-      wakeLock = null;               // allow re-acquiring later
+      wakeLock = null;
       updateWakeButton(false);
     });
     updateWakeButton(true);
@@ -102,8 +107,6 @@ if (wakeBtn) {
       }
     });
 
-    // Browsers release the lock when the app is in the background.
-    // Re-acquire it when the user comes back, if they still want it on.
     document.addEventListener("visibilitychange", async () => {
       if (wantsWakeLock && document.visibilityState === "visible" && wakeLock === null) {
         await requestWakeLock();
